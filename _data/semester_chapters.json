@@ -1,0 +1,278 @@
+[
+  {
+    "id": "league-analysis",
+    "title": "League-wide patterns",
+    "description": "The analysis starts with all 20 clubs. These figures put match scores, shooting, player goals, venue, half-time states, and ground locations in league-wide context before narrowing to the three pairs.",
+    "featured": [
+      {
+        "path": "/images/premier-league-home-away-points.png",
+        "title": "Home and away points by club",
+        "caption": "Chelsea earned 26 points at each venue. Fulham earned 35 at home and 17 away.",
+        "width": 1893,
+        "height": 653
+      },
+      {
+        "path": "/images/semester-project/halftime-points.png",
+        "title": "Points by half-time state",
+        "caption": "Season points are split by whether each club was leading, level, or trailing at half-time.",
+        "width": 1893,
+        "height": 653
+      }
+    ],
+    "more": [
+      {
+        "path": "/images/semester-project/match-goals.png",
+        "title": "Goals scored and conceded per match",
+        "caption": "Box plots summarize each club’s 38 fixtures.",
+        "width": 1899,
+        "height": 725
+      },
+      {
+        "path": "/images/semester-project/goal-margin-cdf.png",
+        "title": "Goal margin by points band",
+        "caption": "Cumulative distributions compare the spread of match goal margins.",
+        "width": 1048,
+        "height": 636
+      },
+      {
+        "path": "/images/semester-project/league-shots-goals.png",
+        "title": "Shots and goals across the league",
+        "caption": "Small visual offsets reveal overlapping match observations.",
+        "width": 1712,
+        "height": 531
+      },
+      {
+        "path": "/images/semester-project/league-scorer-cdf.png",
+        "title": "Player goals by club points band",
+        "caption": "The distributions compare players who scored at least once.",
+        "width": 1042,
+        "height": 636
+      },
+      {
+        "path": "/images/semester-project/regional-points.png",
+        "title": "Points by home-ground region",
+        "caption": "The regions group the locations of the 20 club grounds.",
+        "width": 1577,
+        "height": 1012
+      },
+      {
+        "path": "/images/semester-project/stadium-map.png",
+        "title": "Premier League home grounds",
+        "caption": "The London inset separates labels for nearby grounds.",
+        "width": 1654,
+        "height": 803
+      }
+    ]
+  },
+  {
+    "id": "pair-profiles",
+    "title": "Comparing the three pairs",
+    "description": "Radar profiles compare five measures on scales set by all 20 clubs. Match outcome distributions, shots and goals, and scorer profiles show where the teams differ within each pair.",
+    "featured": [
+      {
+        "path": "/images/semester-project/brentford-brighton-profile.png",
+        "title": "Brentford and Brighton profiles",
+        "caption": "Both clubs finished on 53 points. The chart compares their attacking and defensive measures.",
+        "width": 785,
+        "height": 712
+      },
+      {
+        "path": "/images/semester-project/chelsea-fulham-everton-newcastle.png",
+        "title": "The other two equal-point pairs",
+        "caption": "The same five measures compare Chelsea with Fulham and Everton with Newcastle.",
+        "width": 1674,
+        "height": 712
+      }
+    ],
+    "more": [
+      {
+        "path": "/images/semester-project/pair-goal-margins.png",
+        "title": "Goal-margin distributions by pair",
+        "caption": "The probability of each goal margin is calculated from the club’s matches.",
+        "width": 1764,
+        "height": 546
+      },
+      {
+        "path": "/images/semester-project/pair-shots-goals.png",
+        "title": "Shots and goals within each pair",
+        "caption": "Match-level scatter plots compare scoring with shot volume.",
+        "width": 1722,
+        "height": 546
+      },
+      {
+        "path": "/images/semester-project/pair-scorer-cdf.png",
+        "title": "Player-goal distributions by pair",
+        "caption": "The cumulative distributions compare how goals were spread among each pair’s scorers.",
+        "width": 1731,
+        "height": 546
+      }
+    ]
+  },
+  {
+    "id": "performance-rates",
+    "title": "Finishing, recovery, and close matches",
+    "description": "The league-wide comparisons continue with goals per shot, shot accuracy, goal difference, results after trailing at half-time, penalty shares, and the frequency of one-goal matches.",
+    "featured": [
+      {
+        "path": "/images/semester-project/finishing-rates.png",
+        "title": "Goals per shot and shot accuracy",
+        "caption": "Shot accuracy uses shots on target divided by shots. Team goals per shot includes opponents’ own goals.",
+        "width": 1912,
+        "height": 725
+      },
+      {
+        "path": "/images/semester-project/goal-difference.png",
+        "title": "Goal difference at the same points",
+        "caption": "Chelsea finished at +6 and Fulham at −4 despite both earning 52 points.",
+        "width": 1906,
+        "height": 666
+      }
+    ],
+    "more": [
+      {
+        "path": "/images/semester-project/results-after-trailing.png",
+        "title": "Full-time results after trailing",
+        "caption": "For each club, the denominator is the matches in which it trailed at half-time.",
+        "width": 1899,
+        "height": 692
+      },
+      {
+        "path": "/images/semester-project/penalty-share.png",
+        "title": "Penalty share of player-attributed goals",
+        "caption": "The denominator is the club’s player-attributed goals.",
+        "width": 1905,
+        "height": 666
+      },
+      {
+        "path": "/images/semester-project/one-goal-matches.png",
+        "title": "Share of one-goal matches",
+        "caption": "The denominator is all 38 fixtures for each club.",
+        "width": 1899,
+        "height": 666
+      }
+    ]
+  },
+  {
+    "id": "season-patterns",
+    "title": "Season paths and statistical comparisons",
+    "description": "This part tracks how the six clubs reached their final totals and compares patterns using linear fits, stadium geography, tests across points bands, paired effect sizes, and opponent-adjusted rates.",
+    "featured": [
+      {
+        "path": "/images/semester-project/cumulative-points.png",
+        "title": "Cumulative paths to the same points",
+        "caption": "Each path uses the club’s own match order. The other 14 clubs provide league context.",
+        "width": 1116,
+        "height": 726
+      },
+      {
+        "path": "/images/semester-project/pair-effect-sizes.png",
+        "title": "Pair differences and uncertainty",
+        "caption": "Estimated effect sizes are shown with bootstrap 95% intervals.",
+        "width": 1441,
+        "height": 669
+      }
+    ],
+    "more": [
+      {
+        "path": "/images/semester-project/points-goal-difference.png",
+        "title": "Goal difference and season points",
+        "caption": "The fitted line summarizes the relationship across all 20 clubs.",
+        "width": 1082,
+        "height": 756
+      },
+      {
+        "path": "/images/semester-project/shots-goals-fit.png",
+        "title": "Shots and goals per match",
+        "caption": "The fitted line compares club averages across the season.",
+        "width": 1085,
+        "height": 756
+      },
+      {
+        "path": "/images/semester-project/pair-points-paths.png",
+        "title": "Points paths for the three equal-point cases",
+        "caption": "An additional view of the six clubs’ progress through the season.",
+        "width": 1356,
+        "height": 516
+      },
+      {
+        "path": "/images/semester-project/ground-density.png",
+        "title": "Density of home-ground locations",
+        "caption": "The contours summarize stadium locations. Marker size and color encode season points.",
+        "width": 725,
+        "height": 936
+      },
+      {
+        "path": "/images/semester-project/club-correlations.png",
+        "title": "Pearson correlations across the league",
+        "caption": "The heatmap compares relationships among the club-level measures.",
+        "width": 1013,
+        "height": 899
+      },
+      {
+        "path": "/images/semester-project/opponent-adjustment.png",
+        "title": "Raw and opponent-adjusted scoring",
+        "caption": "The plot compares scoring rates before and after adjustment.",
+        "width": 836,
+        "height": 539
+      }
+    ]
+  },
+  {
+    "id": "club-profiles",
+    "title": "Club profiles and match flow",
+    "description": "The final analyses use ten club features for principal component analysis and Ward clustering. They also trace half-time states into full-time results and compare rolling five-match trends.",
+    "featured": [
+      {
+        "path": "/images/semester-project/club-pca.png",
+        "title": "Principal component analysis",
+        "caption": "The first two components explain 41.8% and 23.8% of the variation, respectively.",
+        "width": 828,
+        "height": 616
+      },
+      {
+        "path": "/images/semester-project/ward-clustering.png",
+        "title": "Club profiles in cluster order",
+        "caption": "The heatmap orders standardized measures using Ward clustering.",
+        "width": 978,
+        "height": 636
+      }
+    ],
+    "more": [
+      {
+        "path": "/images/semester-project/parallel-profiles.png",
+        "title": "Parallel coordinates of club profiles",
+        "caption": "Each line shows a club across the standardized profile measures.",
+        "width": 892,
+        "height": 555
+      },
+      {
+        "path": "/images/semester-project/club-distances.png",
+        "title": "Distances between club profiles",
+        "caption": "Euclidean distances compare the ten-feature profiles.",
+        "width": 696,
+        "height": 657
+      },
+      {
+        "path": "/images/semester-project/raw-rates.png",
+        "title": "Four club-season rates",
+        "caption": "The charts show selected measures in their original units.",
+        "width": 842,
+        "height": 729
+      },
+      {
+        "path": "/images/semester-project/match-flow.png",
+        "title": "Half-time state to full-time result",
+        "caption": "Match outcomes are counted across all 760 team-match records.",
+        "width": 754,
+        "height": 519
+      },
+      {
+        "path": "/images/semester-project/rolling-trends.png",
+        "title": "Five-match rolling trends by pair",
+        "caption": "Rolling windows show how performance varied within the season.",
+        "width": 932,
+        "height": 590
+      }
+    ]
+  }
+]

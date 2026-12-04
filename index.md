@@ -53,39 +53,109 @@ title: Kejia He | Data Science Portfolio
   </div>
 </section>
 
-<section id="semester-project">
-  <div class="project-layout">
-    <aside class="project-meta">
-      <span class="project-tag">CISC7204 semester project</span>
-      <h2>Attacking and Defensive Profiles in the Premier League</h2>
-      <p><strong>Research question</strong> What differences in how clubs play can a season points table hide, especially when two teams finish with the same number of points?</p>
-      <ul class="facts">
-        <li><span>Scope</span><strong>20 clubs and 380 fixtures in 2025–26</strong></li>
-        <li><span>Methods</span><strong>League-wide comparisons and paired case studies</strong></li>
-        <li><span>Result</span><strong>Three pairs finished level on points</strong></li>
-        <li><span>Status</span><strong>Completed · Class G, Team 02</strong></li>
-      </ul>
-      <div class="button-row">
-        <a class="button" href="https://github.com/FAFH1/cisc7204-class-g-team-02">Semester project repository</a>
-      </div>
-    </aside>
-
-    <div class="project-content">
-      <figure class="figure-card">
-        <a href="{{ '/images/premier-league-home-away-points.png' | relative_url }}">
-          <img src="{{ '/images/premier-league-home-away-points.png' | relative_url }}" alt="Paired bars compare home and away points by club. Chelsea earned 26 points at home and 26 away. Fulham earned 35 at home and 17 away." loading="lazy">
-        </a>
-        <figcaption>Chelsea and Fulham both earned 52 points. Chelsea split them evenly between home and away matches, while Fulham earned 35 at home and 17 away. Select the chart for the full-size version.</figcaption>
-      </figure>
-      <div class="callout">
-        <h3>My contribution</h3>
-        <p>I developed the comparisons of home and away points, half-time match states, and home-ground locations. I documented the separate stadium coordinates and regional groupings used for the map.</p>
-      </div>
-      <div class="callout">
-        <h3>Limitation</h3>
-        <p>The analysis covers one league and one season. The observed differences describe how the clubs collected points during that season.</p>
-      </div>
+<section class="semester-project" id="semester-project" aria-labelledby="semester-title">
+  <header class="semester-intro">
+    <p class="eyebrow">CISC7204 semester project · Class G, Team 02</p>
+    <h2 id="semester-title">Attacking and Defensive Profiles in the Premier League</h2>
+    <p>What does the final points table leave out? We compared all 20 clubs in the 2025–26 Premier League and looked closely at three pairs that finished on the same points.</p>
+    <div class="button-row">
+      <a class="button" href="https://github.com/FAFH1/cisc7204-class-g-team-02/blob/main/cisc7204-Class_G-Team_02-SemesterProject_analyse.ipynb">Read the full notebook</a>
+      <a class="button secondary" href="https://github.com/FAFH1/cisc7204-class-g-team-02">Project repository</a>
     </div>
+  </header>
+
+  <dl class="semester-stats">
+    <div><dt>League scope</dt><dd>20 clubs</dd></div>
+    <div><dt>Season sample</dt><dd>380 fixtures</dd></div>
+    <div><dt>Equal-point cases</dt><dd>3 pairs</dd></div>
+    <div><dt>Project status</dt><dd>Completed</dd></div>
+  </dl>
+
+  <nav class="semester-nav" aria-label="Semester project contents">
+    <a href="#semester-results">Results</a>
+    <a href="#semester-methods">Data and methods</a>
+    <a href="#league-analysis">League patterns</a>
+    <a href="#pair-profiles">Pair profiles</a>
+    <a href="#performance-rates">Performance rates</a>
+    <a href="#season-patterns">Season patterns</a>
+    <a href="#club-profiles">Club profiles</a>
+    <a href="#semester-reproduce">Reproduce</a>
+  </nav>
+
+  <div class="semester-chapter" id="semester-results">
+    <h3>Three pairs, three different stories</h3>
+    <div class="semester-pairs">
+      <article>
+        <p class="pair-points">53 <span>points</span></p>
+        <h4>Brentford and Brighton</h4>
+        <p>Brentford scored 55 goals from 405 shots. Brighton scored 52 from 495.</p>
+      </article>
+      <article>
+        <p class="pair-points">52 <span>points</span></p>
+        <h4>Chelsea and Fulham</h4>
+        <p>Chelsea finished at +6 goal difference and Fulham at −4. Chelsea earned 26 points at each venue. Fulham earned 35 at home and 17 away.</p>
+      </article>
+      <article>
+        <p class="pair-points">49 <span>points</span></p>
+        <h4>Everton and Newcastle</h4>
+        <p>Everton earned 23 points at home and 26 away. Newcastle earned 32 at home and 17 away.</p>
+      </article>
+    </div>
+  </div>
+
+  <div class="semester-chapter" id="semester-methods">
+    <h3>Data and methods</h3>
+    <div class="semester-methods">
+      <article>
+        <h4>Data sources</h4>
+        <p>Fixtures and match statistics came from DataHub and Football-Data. We filtered the Kaggle player dataset to 551 Premier League player-club records and used the team’s Assignment 01 totals to validate the reconstructed standings. Natural Earth supplied the map layers.</p>
+      </article>
+      <article>
+        <h4>Validation and pair selection</h4>
+        <p>We expanded 380 fixtures into 760 team-match records and checked 240 values against the Assignment 01 table with zero mismatches. We examined all 190 unordered club pairs and identified three with exactly equal points.</p>
+      </article>
+      <article>
+        <h4>Measures and comparisons</h4>
+        <p>We used match distributions, scoring concentration, home and away splits, and half-time states to describe performance. The later analyses include regression, points-band tests, bootstrap intervals, opponent adjustment, PCA, and clustering.</p>
+      </article>
+    </div>
+  </div>
+
+  {% for chapter in site.data.semester_chapters %}
+  <div class="semester-chapter" id="{{ chapter.id }}">
+    <h3>{{ chapter.title | escape }}</h3>
+    <p class="chapter-description">{{ chapter.description | escape }}</p>
+    <div class="semester-gallery">
+      {% for chart in chapter.featured %}
+      {% include semester-figure.html chart=chart %}
+      {% endfor %}
+    </div>
+    <details class="semester-more">
+      <summary>Show {{ chapter.more.size }} more figures</summary>
+      <div class="semester-gallery">
+        {% for chart in chapter.more %}
+        {% include semester-figure.html chart=chart %}
+        {% endfor %}
+      </div>
+    </details>
+  </div>
+  {% endfor %}
+
+  <div class="semester-chapter" id="semester-reproduce">
+    <h3>Limitations and reproducibility</h3>
+    <div class="semester-methods">
+      <article>
+        <h4>Scope of the evidence</h4>
+        <p>The study covers one league and one season. The results are descriptive, with three exact-point cases. Match results and player goal totals agree at league level once own goals are counted. Attribution at the individual club level remains uncertain.</p>
+      </article>
+      <article>
+        <h4>Run the analysis</h4>
+        <p>The repository includes the complete 27-step notebook, three CSV inputs, a codebook, dependency versions, and setup instructions. The notebook contains the underlying tables, statistical outputs, and all 33 figures.</p>
+        <a href="https://github.com/FAFH1/cisc7204-class-g-team-02#install-and-run">Setup instructions</a>
+        · <a href="https://github.com/FAFH1/cisc7204-class-g-team-02#data-sources-and-usage-permissions">Data sources and permissions</a>
+      </article>
+    </div>
+    <p class="semester-credits"><strong>Team 02</strong> · Chen Iat Hong, Tang Chi In, He Ke Jia, Dong Yu Shuo, Chen Yi Ming, and Qi Zhen</p>
   </div>
 </section>
 

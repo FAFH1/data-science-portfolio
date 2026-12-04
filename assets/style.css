@@ -131,15 +131,11 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 .skill-card { padding: 1.35rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .skill-card h3 { margin: 0 0 0.35rem; font-size: 1.02rem; }
 .skill-card p { margin: 0; font-size: 0.9rem; }
-.project-layout { display: grid; grid-template-columns: 0.75fr 1.25fr; gap: clamp(2rem, 7vw, 7rem); align-items: start; }
-.project-meta { position: sticky; top: 100px; }
 .project-tag { color: var(--accent); font-size: 0.82rem; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; }
-.project-meta h2 { margin: 0.8rem 0 1.4rem; }
 .facts { margin: 2rem 0 0; padding: 0; list-style: none; }
 .facts li { padding: 0.8rem 0; border-top: 1px solid var(--line); }
 .facts span { display: block; color: var(--muted); font-size: 0.75rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; }
 .facts strong { display: block; margin-top: 0.15rem; }
-.project-content { min-width: 0; }
 .figure-card {
   margin: 0 0 2rem;
   padding: 1rem;
@@ -150,6 +146,52 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 }
 .figure-card img { display: block; width: 100%; height: auto; border-radius: 10px; }
 figcaption { padding: 0.9rem 0.3rem 0.1rem; color: var(--muted); font-size: 0.84rem; }
+.semester-project { background: #f5f6ef; border-top: 1px solid var(--line); }
+.semester-intro h2 { max-width: 22ch; margin: 0.15rem 0 1.2rem; }
+.semester-intro > p:not(.eyebrow) { max-width: 65ch; margin: 0; font-size: 1.12rem; }
+.semester-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 2.3rem 0 0;
+  border-block: 1px solid var(--line);
+}
+.semester-stats > div { padding: 1rem 0.8rem; }
+.semester-stats > div:first-child { padding-left: 0; }
+.semester-stats > div + div { border-left: 1px solid var(--line); }
+.semester-stats dt { color: var(--muted); font-size: 0.8rem; }
+.semester-stats dd { margin: 0; font-size: clamp(1.03rem, 2vw, 1.45rem); font-weight: 800; }
+.semester-nav { display: flex; flex-wrap: wrap; gap: 0.3rem 1.25rem; padding: 0.85rem 0; }
+.semester-nav a { font-size: 0.9rem; font-weight: 650; }
+.semester-chapter { margin-top: clamp(2.5rem, 6vw, 4.5rem); scroll-margin-top: 6rem; }
+.semester-chapter h3 { margin: 0 0 0.8rem; }
+.semester-chapter .chapter-description { max-width: 72ch; margin: 0 0 1.25rem; }
+.semester-pairs, .semester-methods, .semester-gallery {
+  display: grid;
+  gap: clamp(0.85rem, 2.3vw, 1.5rem);
+}
+.semester-pairs, .semester-methods { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+.semester-pairs article, .semester-methods article {
+  padding: clamp(1rem, 2vw, 1.45rem);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+}
+.semester-pairs h4, .semester-methods h4 { margin: 0 0 0.35rem; font-size: 1.04rem; }
+.semester-pairs p, .semester-methods p { margin: 0; font-size: 0.94rem; }
+.semester-methods a { font-size: 0.9rem; }
+.semester-methods p + a { display: inline-block; margin-top: 0.65rem; }
+.semester-pairs .pair-points { margin-bottom: 0.65rem; color: var(--accent); font-size: 2rem; font-weight: 850; line-height: 1.1; }
+.pair-points span { font-size: 0.82rem; font-weight: 750; }
+.semester-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.semester-gallery .figure-card { margin: 0; box-shadow: 0 6px 20px rgba(42, 52, 65, 0.05); }
+.semester-gallery .figure-card a { display: block; aspect-ratio: 3 / 2; background: #fff; border-radius: 10px; }
+.semester-gallery .figure-card img { height: 100%; object-fit: contain; }
+.semester-gallery figcaption strong { display: block; margin-bottom: 0.2rem; color: var(--ink); font-size: 0.98rem; }
+.semester-more { margin-top: 0.75rem; }
+.semester-more summary { width: fit-content; padding: 0.5rem 0; color: var(--accent); cursor: pointer; font-size: 0.92rem; font-weight: 700; }
+.semester-more summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+.semester-more .semester-gallery { margin-top: 0.55rem; }
+.semester-credits { margin: 1.4rem 0 0; font-size: 0.88rem; }
 .iris-project {
   border-top: 1px solid var(--line);
   background: #f0eee6;
@@ -198,21 +240,23 @@ figcaption { padding: 0.9rem 0.3rem 0.1rem; color: var(--muted); font-size: 0.84
 .iris-findings strong { display: block; line-height: 1.3; }
 .iris-findings p { margin: 0.2rem 0 0; font-size: 0.9rem; line-height: 1.5; }
 .callout { padding: 1.4rem; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
-.callout + .callout { margin-top: 1rem; }
 .callout h3 { margin: 0 0 0.35rem; font-size: 1.18rem; }
 .callout p { margin: 0; }
 .site-footer { padding: 2rem 1.25rem; border-top: 1px solid var(--line); text-align: center; }
 .site-footer p { margin: 0; font-size: 0.85rem; }
 
 @media (max-width: 850px) {
-  .hero, .about-grid, .project-layout { grid-template-columns: 1fr; }
+  .hero, .about-grid { grid-template-columns: 1fr; }
   .hero { min-height: auto; padding-top: 4rem; }
   .hero-card { max-width: 520px; }
   .skill-grid { grid-template-columns: 1fr; }
-  .project-meta { position: static; }
   .iris-evidence { grid-template-columns: 1fr; }
 }
 @media (max-width: 700px) {
+  .semester-gallery { grid-template-columns: 1fr; }
+  .semester-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .semester-stats > div:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .semester-stats > div:nth-child(n+3) { border-top: 1px solid var(--line); }
   .iris-intro { flex-direction: column; align-items: flex-start; }
   .iris-charts { grid-template-columns: 1fr; }
   .iris-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }

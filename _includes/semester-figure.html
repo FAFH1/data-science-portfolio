@@ -1,0 +1,9 @@
+<figure class="figure-card">
+  <a href="{{ include.chart.path | relative_url }}">
+    <img src="{{ include.chart.path | relative_url }}" alt="{{ include.chart.title | escape }}" width="{{ include.chart.width }}" height="{{ include.chart.height }}" loading="lazy">
+  </a>
+  <figcaption>
+    <strong>{{ include.chart.title | escape }}</strong>
+    {{ include.chart.caption | escape }}
+  </figcaption>
+</figure>
