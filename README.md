@@ -11,7 +11,12 @@ portfolio. The site is built from `index.md` using a lightweight Jekyll layout.
 - `images/` — project visualizations
 - `_config.yml` — GitHub Pages configuration
 
-## Featured project
+## Projects
+
+[Attacking and Defensive Profiles in the Premier League](https://github.com/FAFH1/cisc7204-class-g-team-02)
+
+The CISC7204 team project compares the 20 clubs in the 2025–26 season, with
+case studies on three pairs that finished level on points.
 
 [Iris Species: Measurement Patterns and a Reproducible Classification Baseline](https://github.com/FAFH1/data-science-project)
 

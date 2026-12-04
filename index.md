@@ -9,16 +9,16 @@ title: Kejia He | Data Science Portfolio
     <h1>Turning data into <span>clear evidence.</span></h1>
     <p class="lede">I am Kejia He, a data science learner interested in exploratory analysis, reproducible workflows, and visual storytelling. This portfolio shows how I move from a research question to validated results that another person can rerun.</p>
     <div class="button-row">
-      <a class="button" href="#project">View the project</a>
-      <a class="button secondary" href="https://github.com/FAFH1/data-science-project">Open the repository</a>
+      <a class="button" href="#semester-project">View the semester project</a>
+      <a class="button secondary" href="#project">View the Iris project</a>
     </div>
   </div>
   <aside class="hero-card" aria-label="Featured project summary">
     <span class="status">Project completed</span>
-    <strong>Iris species classification</strong>
-    <p>A transparent baseline combining exploratory data analysis with a reproducible hold-out evaluation.</p>
-    <div class="metric">80%</div>
-    <div class="metric-label">hold-out accuracy across three species</div>
+    <strong>Attacking and Defensive Profiles in the Premier League</strong>
+    <p>Our CISC7204 team analyzed all 20 clubs in the 2025–26 season.</p>
+    <div class="metric">3</div>
+    <div class="metric-label">pairs of clubs finished level on points</div>
   </aside>
 </section>
 
@@ -30,7 +30,7 @@ title: Kejia He | Data Science Portfolio
     </div>
     <div class="about-copy">
       <p>My approach is simple: ask a focused question, inspect the data before modelling it, communicate findings visually, and document every step so the result can be checked.</p>
-      <p>This project demonstrates the full workflow — data validation, descriptive analysis, classification, evaluation, visualization, and public documentation. I am continuing to strengthen my skills in statistical reasoning, machine learning, and accessible data communication.</p>
+      <p>These projects demonstrate data validation, descriptive analysis, classification, evaluation, visualization, and public documentation. I am continuing to strengthen my skills in statistical reasoning, machine learning, and accessible data communication.</p>
     </div>
   </div>
 </section>
@@ -53,10 +53,46 @@ title: Kejia He | Data Science Portfolio
   </div>
 </section>
 
+<section id="semester-project">
+  <div class="project-layout">
+    <aside class="project-meta">
+      <span class="project-tag">CISC7204 semester project</span>
+      <h2>Attacking and Defensive Profiles in the Premier League</h2>
+      <p><strong>Research question</strong> What differences in how clubs play can a season points table hide, especially when two teams finish with the same number of points?</p>
+      <ul class="facts">
+        <li><span>Scope</span><strong>20 clubs and 380 fixtures in 2025–26</strong></li>
+        <li><span>Methods</span><strong>League-wide comparisons and paired case studies</strong></li>
+        <li><span>Result</span><strong>Three pairs finished level on points</strong></li>
+        <li><span>Status</span><strong>Completed · Class G, Team 02</strong></li>
+      </ul>
+      <div class="button-row">
+        <a class="button" href="https://github.com/FAFH1/cisc7204-class-g-team-02">Semester project repository</a>
+      </div>
+    </aside>
+
+    <div class="project-content">
+      <figure class="figure-card">
+        <a href="{{ '/images/premier-league-home-away-points.png' | relative_url }}">
+          <img src="{{ '/images/premier-league-home-away-points.png' | relative_url }}" alt="Paired bars compare home and away points by club. Chelsea earned 26 points at home and 26 away. Fulham earned 35 at home and 17 away." loading="lazy">
+        </a>
+        <figcaption>Chelsea and Fulham both earned 52 points. Chelsea split them evenly between home and away matches, while Fulham earned 35 at home and 17 away. Select the chart for the full-size version.</figcaption>
+      </figure>
+      <div class="callout">
+        <h3>My contribution</h3>
+        <p>I developed the comparisons of home and away points, half-time match states, and home-ground locations. I documented the separate stadium coordinates and regional groupings used for the map.</p>
+      </div>
+      <div class="callout">
+        <h3>Limitation</h3>
+        <p>The analysis covers one league and one season. The observed differences describe how the clubs collected points during that season.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="project">
   <div class="project-layout">
     <aside class="project-meta">
-      <span class="project-tag">Featured project</span>
+      <span class="project-tag">Independent project</span>
       <h2>Iris species: measurement patterns and classification</h2>
       <p><strong>Research question:</strong> How do flower measurements differ among Iris species, and how well can a simple distance-based model classify unseen flowers?</p>
       <ul class="facts">
