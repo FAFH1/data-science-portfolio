@@ -89,62 +89,71 @@ title: Kejia He | Data Science Portfolio
   </div>
 </section>
 
-<section id="project">
-  <div class="project-layout">
-    <aside class="project-meta">
+<section class="iris-project" id="project" aria-labelledby="iris-title">
+  <header class="iris-intro">
+    <div>
       <span class="project-tag">Independent project</span>
-      <h2>Iris species: measurement patterns and classification</h2>
+      <h2 id="iris-title">Iris species: measurement patterns and classification</h2>
       <p><strong>Research question:</strong> How do flower measurements differ among Iris species, and how well can a simple distance-based model classify unseen flowers?</p>
-      <ul class="facts">
-        <li><span>Dataset</span><strong>150 Iris flowers</strong></li>
-        <li><span>Methods</span><strong>Exploratory analysis + nearest centroid</strong></li>
-        <li><span>Result</span><strong>80% hold-out accuracy</strong></li>
-        <li><span>Status</span><strong>Completed</strong></li>
-      </ul>
-      <div class="button-row">
-        <a class="button" href="https://github.com/FAFH1/data-science-project">Project repository</a>
-      </div>
-    </aside>
+    </div>
+    <a class="button secondary" href="https://github.com/FAFH1/data-science-project">Project repository</a>
+  </header>
 
-    <div class="project-content">
-      <figure class="figure-card">
-        <img src="{{ '/images/project-petal-scatter.png' | relative_url }}" alt="Scatter plot showing petal length and width for three Iris species">
-        <figcaption>Setosa forms a clear cluster, while versicolor and virginica overlap in petal measurements.</figcaption>
-      </figure>
+  <ul class="facts iris-facts">
+    <li><span>Dataset</span><strong>150 Iris flowers</strong></li>
+    <li><span>Methods</span><strong>Exploratory analysis + nearest centroid</strong></li>
+    <li><span>Result</span><strong>80% hold-out accuracy</strong></li>
+    <li><span>Status</span><strong>Completed</strong></li>
+  </ul>
 
-      <div class="finding-grid">
-        <div class="finding">
+  <div class="iris-evidence">
+    <figure class="figure-card">
+      <a href="{{ '/images/project-petal-scatter.png' | relative_url }}">
+        <img src="{{ '/images/project-petal-scatter.png' | relative_url }}" alt="Scatter plot showing petal length and width for three Iris species" width="1400" height="900" loading="lazy">
+      </a>
+      <figcaption>Setosa forms a clear cluster, while versicolor and virginica overlap in petal measurements.</figcaption>
+    </figure>
+
+    <div class="iris-findings">
+      <h3>Key findings</h3>
+      <ul>
+        <li>
           <strong>Petal length separates species</strong>
           <p>Mean petal length rises from 1.46 cm for setosa to 4.26 cm for versicolor and 5.55 cm for virginica.</p>
-        </div>
-        <div class="finding">
+        </li>
+        <li>
           <strong>Two measurements move together</strong>
           <p>Petal length and petal width have a strong positive correlation of 0.963.</p>
-        </div>
-        <div class="finding">
+        </li>
+        <li>
           <strong>Classification is useful but imperfect</strong>
           <p>The baseline classifies every test setosa correctly but confuses some versicolor and virginica flowers.</p>
-        </div>
-        <div class="finding">
+        </li>
+        <li>
           <strong>Visual evidence supports the model result</strong>
           <p>The confusion matrix agrees with the overlap visible in the scatter plot.</p>
-        </div>
-      </div>
-
-      <figure class="figure-card">
-        <img src="{{ '/images/project-species-means.png' | relative_url }}" alt="Bar chart of mean petal length by Iris species">
-        <figcaption>Mean petal length by species with one standard deviation shown by the whiskers.</figcaption>
-      </figure>
-
-      <figure class="figure-card">
-        <img src="{{ '/images/project-confusion-matrix.png' | relative_url }}" alt="Confusion matrix for the nearest-centroid classifier">
-        <figcaption>The hold-out confusion matrix makes the type and scale of classification errors explicit.</figcaption>
-      </figure>
-
-      <div class="callout">
-        <h3>What I would improve next</h3>
-        <p>I would test repeated cross-validation and compare the baseline with logistic regression and tree-based models. I would also add a small uncertainty analysis so the accuracy estimate is not based on a single train/test split.</p>
-      </div>
+        </li>
+      </ul>
     </div>
+  </div>
+
+  <div class="iris-charts">
+    <figure class="figure-card">
+      <a href="{{ '/images/project-species-means.png' | relative_url }}">
+        <img src="{{ '/images/project-species-means.png' | relative_url }}" alt="Bar chart of mean petal length by Iris species" width="1200" height="800" loading="lazy">
+      </a>
+      <figcaption>Mean petal length by species with one standard deviation shown by the whiskers.</figcaption>
+    </figure>
+    <figure class="figure-card">
+      <a href="{{ '/images/project-confusion-matrix.png' | relative_url }}">
+        <img src="{{ '/images/project-confusion-matrix.png' | relative_url }}" alt="Confusion matrix for the nearest-centroid classifier" width="1100" height="860" loading="lazy">
+      </a>
+      <figcaption>The hold-out confusion matrix makes the type and scale of classification errors explicit.</figcaption>
+    </figure>
+  </div>
+
+  <div class="callout">
+    <h3>What I would improve next</h3>
+    <p>I would test repeated cross-validation and compare the baseline with logistic regression and tree-based models. I would also add a small uncertainty analysis so the accuracy estimate is not based on a single train/test split.</p>
   </div>
 </section>
